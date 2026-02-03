@@ -525,7 +525,6 @@ Naman Malik
 - [Bart-De-Pauw](https://github.com/Bart-De-Pauw)
 - [Basit Channa](https://github.com/basitbc)
 - [Basma BT](https://github.com/Boutaib-Basma)
-- [Bastian Ibañez](https://github.com/bastianibanez)
 - [Beetlesliu](https://github.com/Beetlesliu)
 - [Ben Huotari](https://github.com/benhuotari)
 - [Berekia Obed](https://github.com/berekiao)
